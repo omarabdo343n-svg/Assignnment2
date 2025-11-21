@@ -1,0 +1,13 @@
+all: omar output_program simple_program
+
+omar: omar.c
+	gcc omar.c -o omar
+
+output_program: omar1.c omar2.c
+	gcc omar1.c omar2.c -o output_program
+
+simple_program: simple_program.c
+	gcc simple_program.c -o simple_program
+
+clean:
+	rm -f process_creation output_program simple_program
